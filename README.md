@@ -1,12 +1,17 @@
 # Video Game Sales Analysis 
 
 ## Group Members
-- 27109060 - Avishka Shalitha
+27109060	Avishka Premarathna
+27109118	Heepitiye Chathuranga
+27109089	Dihini Ranaweera
+27109119	Sasanga Sithmina
+27109105	Sehan Maduwantha
+27113906	Tharanjee Dahanayaka
 
 ## Project Overview
 Predicting video game sales (Linear Regression) and identifying regional market segments (K-Means Clustering) using the Video Game Sales dataset.
 
-## Techniques
+## Modelling Techniques
 1. **Linear Regression** — Global sales prediction (Platform, Genre, Year, Publisher)
 2. **K-Means Clustering** — Regional segmentation (NA, EU, JP, Other sales)
 
@@ -22,5 +27,3 @@ Predicting video game sales (Linear Regression) and identifying regional market 
 2. Run scripts 02–10 in order
 3. Outputs saved to `Output/`
 
-## Generative AI Declaration
-See Appendix in Final_Report.docx.
